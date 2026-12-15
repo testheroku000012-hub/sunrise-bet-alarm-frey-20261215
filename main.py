@@ -1,10 +1,10 @@
-"""Write the 5 A.M. alarm-clock text to /output/entry.txt."""
+"""Write the single 5 A.M. alarm-clock line to /output/entry.txt, deterministically."""
 
 import os
 
 LINE = (
-    "Good morning! I bet the sunrise you'd be up before it, "
-    "and I refuse to lose money to a giant ball of gas."
+    "Good morning: I have notified the sun, the coffee, and your "
+    "calendar; the only one not briefed is you."
 )
 
 
