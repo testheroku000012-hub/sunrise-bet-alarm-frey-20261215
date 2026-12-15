@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Good morning: I have notified the sun, the coffee, and your "
-    "calendar; the only one not briefed is you."
+    "Good morning: I've notified the sun, the coffee, and your "
+    "calendar — you're the only one who hasn't beeped back."
 )
 
 
